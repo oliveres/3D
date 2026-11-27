@@ -1,0 +1,168 @@
+{
+  "revision": 16,
+  "params": {
+    "riser_width": 13.2,
+    "riser_height": 13.7,
+    "conduit_diameter": 15.8,
+    "conduit_inner_diameter": 10.5,
+    "rack_side": "left"
+  },
+  "body_mm": [
+    46,
+    72,
+    32.0
+  ],
+  "base_part_mm": [
+    73,
+    72,
+    21.25
+  ],
+  "lid_part_mm": [
+    46,
+    72,
+    16.0
+  ],
+  "rack_mount": {
+    "side": "left",
+    "pitch": 44.45,
+    "hole_diameter": 6.6,
+    "ear_thickness": 4,
+    "hole_centres": [
+      [
+        -18,
+        13.775
+      ],
+      [
+        -18,
+        58.225
+      ]
+    ],
+    "overall_width": 73,
+    "layout_lid_x": 54
+  },
+  "height_mode": "Automatic, each half rounded upwards to 0.5 mm; at least 3 mm below tie-head pockets and blind pilots",
+  "conduit_insertion_depth_mm": 14,
+  "guide_length_mm": 10,
+  "guide_exit_diameter_mm": 9.9,
+  "guide_mouth_diameter_mm": 14.0,
+  "divider_nose_radius_mm": 1.2,
+  "divider_nose_y_mm": 33,
+  "divider": {
+    "nose_y": 33,
+    "height_above_floor": 18.25,
+    "top_z": 21.25,
+    "lid_gap": 7.75,
+    "end_y": 58,
+    "end_inset_from_outlet": 14,
+    "height_reference": "Top of the conduit inside diameter before funnels; linear taper to the joint plane at the conduit stop",
+    "slope_start_y": 48,
+    "slope_end_y": 58,
+    "slope_length": 10,
+    "end_top_z": 16.0,
+    "end_height_above_floor": 13.0,
+    "lid_fin": false,
+    "lateral_clearance": 0.3
+  },
+  "wall_mm": 2.6,
+  "floor_mm": 3,
+  "min_tie_head_pocket_floor_mm": 3.1,
+  "blind_pilot_floor_mm": 4.0,
+  "screw_positions_mm": [
+    [
+      6.5,
+      7
+    ],
+    [
+      39.5,
+      7
+    ],
+    [
+      23,
+      67
+    ]
+  ],
+  "screws": "3 x 3 mm countersunk self-tapping screws; start with 25 mm length",
+  "screw_engagement_mm": 9.0,
+  "pilot_depth_mm": 12,
+  "pilot_diameter_mm": 2.4,
+  "countersink_diameter_mm": 6.6,
+  "countersink_angle_deg": 90,
+  "conduit_rib_tip_diameter_mm": 15.1,
+  "conduit_rib": {
+    "height_from_bore_wall": 0.55,
+    "radial_interference": 0.35,
+    "tip_diameter": 15.1,
+    "axial_width": 1.4
+  },
+  "riser_rib_tip_axes_mm": [
+    13.2,
+    13.7
+  ],
+  "riser_stop": {
+    "straight_bore_before_stop": true,
+    "jacket_thickness": 1.5,
+    "extension_length": 2,
+    "insertion_depth": 14,
+    "end_y": 16,
+    "aperture_axes": [
+      10.2,
+      10.7
+    ],
+    "gap_to_fin_nose": 17
+  },
+  "tie_head_pocket": {
+    "width": 9,
+    "length": 8,
+    "headroom_above_cable": 5,
+    "open_to_joint": true
+  },
+  "zip_tie_width_nominal_mm": 3.6,
+  "zip_channel_width_mm": 4.2,
+  "tie_channel": {
+    "width": 4.2,
+    "side_clearance": 1.3,
+    "bottom_clearance": 1.8,
+    "bottom_extra": 0.5,
+    "floor_below_riser": 6.35,
+    "floor_below_conduit": 5.3
+  },
+  "physical_fit_tested": false,
+  "parts": {
+    "base": {
+      "volume_mm3": 34457.5,
+      "faces": 20616,
+      "watertight": true,
+      "consistent_winding": true,
+      "bounds_mm": [
+        [
+          -26.9977,
+          0.0,
+          0.0
+        ],
+        [
+          46.0,
+          72.0,
+          21.25
+        ]
+      ]
+    },
+    "lid": {
+      "volume_mm3": 24586.83,
+      "faces": 16240,
+      "watertight": true,
+      "consistent_winding": true,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          46.0,
+          72.0,
+          16.0
+        ]
+      ]
+    }
+  }
+}
