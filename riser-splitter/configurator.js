@@ -64,13 +64,13 @@
     const hh=Math.ceil(2*Math.max(15,Math.max(p.riser_height,p.conduit_diameter)/2+8))/2;
     const finTop=hh+p.conduit_inner_diameter/2;
     const next=JSON.parse(JSON.stringify(previous));
-    next.params={...p};next.parts={base,lid};next.body=[46,72,2*hh];next.half_height=hh;
+    next.params={...p};next.parts={base,lid};next.body=[46,previous.body[1],2*hh];next.half_height=hh;
     delete next.validation;
     Object.assign(next.divider,{height_above_floor:finTop-3,top_z:finTop,lid_gap:2*hh-3-finTop,end_top_z:hh,end_height_above_floor:hh-3});
     next.riser_stop.aperture_axes=[p.riser_width-3,p.riser_height-3].map(v=>Math.round(v*1000)/1000);
     next.conduit_rib.tip_diameter=Math.round((p.conduit_diameter-.7)*1000)/1000;
     Object.assign(next.tie_channel,{floor_below_riser:hh-p.riser_height/2-2.8,floor_below_conduit:hh-p.conduit_diameter/2-2.8});
-    Object.assign(next.rack,{side:p.rack_side,layout_lid_x:p.rack_side==='right'?81:54,hole_centres:[13.775,58.225].map(y=>[p.rack_side==='right'?64:-18,y])});
+    Object.assign(next.rack,{side:p.rack_side,layout_lid_x:p.rack_side==='right'?81:54,hole_centres:[previous.body[1]/2-44.45/2,previous.body[1]/2+44.45/2].map(y=>[p.rack_side==='right'?64:-18,y])});
     if(cache.size>=8) cache.delete(cache.keys().next().value);
     cache.set(keyOf(p),next);
     return next;

@@ -1,0 +1,80 @@
+{
+  "revision": 2,
+  "units": "mm",
+  "default_A": 98.8,
+  "default_B": 84.2,
+  "A_range": [
+    50,
+    200
+  ],
+  "B_range": [
+    60,
+    200
+  ],
+  "default_mounting_screw": "M3",
+  "mounting_screws": [
+    "M3",
+    "M4",
+    "M5",
+    "M6"
+  ],
+  "fasteners": {
+    "3": [
+      3.4,
+      5.5,
+      2.4
+    ],
+    "4": [
+      4.5,
+      7.0,
+      3.2
+    ],
+    "5": [
+      5.5,
+      8.0,
+      4.0
+    ],
+    "6": [
+      6.6,
+      10.0,
+      5.0
+    ]
+  },
+  "frame_envelope": [
+    113.8,
+    99.2,
+    9.0
+  ],
+  "assembly_envelope": [
+    113.8,
+    99.2,
+    19.2
+  ],
+  "mounting_plane_from_rail": 15.0,
+  "frame_plate_thickness": 4.5,
+  "thickness_by_device_screw": {
+    "3": 4.5,
+    "4": 5.5,
+    "5": 6.5,
+    "6": 7.5
+  },
+  "rail_clip_count": 2,
+  "rail_clip_revision": 5,
+  "clip_centre_pitch": 86.8,
+  "clip_assembly_screws": "4 x M4 x 12, 90-degree countersunk (DIN 7991 / ISO 10642) + 4 plain M4 nuts",
+  "countersink_angle": 90,
+  "countersink_max_diameter": 9.4,
+  "countersink_top": 13.8,
+  "countersink_bottom": 11.35,
+  "rail_stop_spacing": 35.75,
+  "rail_sheet_thickness": 1,
+  "static_U_clearance": 0.8,
+  "source": "https://www.victronenergy.com/upload/documents/Orion-Tr-110W-120W-Isolated.PDF",
+  "source_device_hole_diameter": 3.8,
+  "source_device_envelope": [
+    114,
+    100.2,
+    46.8
+  ],
+  "physical_validation": false
+}

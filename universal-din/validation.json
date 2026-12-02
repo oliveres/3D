@@ -1,0 +1,12 @@
+{
+  "frame_browser_cases": 24,
+  "independent_CAD_cases": 5,
+  "closed_single_body_meshes": true,
+  "matched_contact_area_mm2": 1124.408294071666,
+  "assembly_and_fastener_collisions": false,
+  "clip_unchanged": true,
+  "static_U_gap_mm": 0.8,
+  "minimum_nut_roof_mm": 1.85,
+  "countersink_angle_deg": 90,
+  "physical_validation": false
+}

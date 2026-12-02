@@ -1,4 +1,4 @@
-// RISER fibre breakout enclosure — fit prototype v16, units mm.
+// RISER fibre breakout enclosure — fit prototype v17, units mm.
 // Two open halves; rack ears are fused into the lower half before subtracting bores.
 /* [Cable sizes] */
 riser_width = 13.2; // [6:0.1:18]
@@ -14,7 +14,9 @@ pilot_diameter = 2.4; // [2.2:0.1:2.6]
 conduit_rib_interference = 0.7; // [0:0.05:1]
 /* [Hidden] */
 $fn=80;
-W=46; L=72; floor=3; wall=2.6;
+// Add a straight 50 mm routing section before the original divider.
+routing_extension=50;
+W=46; L=72+routing_extension; floor=3; wall=2.6;
 pilot_depth=12; tie_head_depth=5; tie_head_width=9; tie_head_length=8;
 // Preserve the floor below the deepest tie-head pocket and the blind pilots.
 // Round each half up to the next 0.5 mm; default: 16 mm per half, 32 mm assembled.
@@ -32,6 +34,7 @@ guide_exit=conduit_inner_diameter-.6; // 0.3 mm radial margin inside the measure
 guide_mouth=conduit_inner_diameter+3.5;
 screws=[[6.5,7],[W-6.5,7],[W/2,L-5]];
 rack_pitch=44.45; // Middle holes of two adjacent rack units (EIA-310 / IEC 60297 pattern).
+// Centre the original rack-hole pair on the extended enclosure.
 rack_ys=[L/2-rack_pitch/2,L/2+rack_pitch/2];
 ear_offset=18; ear_radius=9; ear_thickness=4; rack_hole=6.6; root_blend=3;
 assert(riser_width>=6&&riser_width<=18&&riser_height>=6&&riser_height<=18);
@@ -111,16 +114,16 @@ module conduit_bore(){
 }
 function bezier(a,b,c,d,t)=(1-t)*(1-t)*(1-t)*a+3*(1-t)*(1-t)*t*b+3*(1-t)*t*t*c+t*t*t*d;
 module guide_fin_outline(){
- // Rounded 1.2 mm nose starts at Y=33 mm, leaving 17 mm after the RISER stop extension.
+ // Rounded 1.2 mm nose starts at Y=83 mm, leaving 67 mm after the RISER stop extension.
  // Tangent-continuous sides join the unchanged outlet funnels.
  // Shared planform; the divider belongs to the base only.
  m=guide_mouth/2; g=guide_exit/2; half_pitch=(conduit_diameter+8)/2;
  h=half_pitch-m; slope=2*(m-g)/guide_length;
  right=concat([for(i=[0:48])let(t=i/48)
-  [W/2+bezier(1.2,1.2,h-slope*8,h,t),bezier(34.2,40,40,48,t)]],
+  [W/2+bezier(1.2,1.2,h-slope*8,h,t),routing_extension+bezier(34.2,40,40,48,t)]],
   [for(i=[1:32])let(t=i/32)[W/2+half_pitch-(g+(m-g)*(1-t)*(1-t)),fin_end-guide_length+guide_length*t]]);
  outline=concat(right,[for(i=[len(right)-1:-1:0])[W-right[i][0],right[i][1]]],
-  [for(i=[1:23])let(a=180+180*i/24)[W/2+1.2*cos(a),34.2+1.2*sin(a)]]);
+  [for(i=[1:23])let(a=180+180*i/24)[W/2+1.2*cos(a),routing_extension+34.2+1.2*sin(a)]]);
  polygon(outline);
 }
 module guide_fin(){

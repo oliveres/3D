@@ -1,0 +1,12 @@
+[
+  {
+    "file": "scad_default_v2.stl",
+    "watertight": true,
+    "relative_volume_difference": 7.064638718240392e-07
+  },
+  {
+    "file": "scad_min_M6_v2.stl",
+    "watertight": true,
+    "relative_volume_difference": 1.8710780038488165e-06
+  }
+]
