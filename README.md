@@ -11,6 +11,9 @@
 | DIN rail distribution stud — M6 / M8 / M10 | [Open configurator](https://oliveres.github.io/3D/din-rail/) | [Project folder](din-rail/) |
 | DIN rail MEGA fuse holder — 2 × M8, 50.8 mm pitch | [Open configurator](https://oliveres.github.io/3D/mega-fuse/) | [Project folder](mega-fuse/) |
 | Universal DIN rail adapter — Victron Orion / four-hole mounting | [Open configurator](https://oliveres.github.io/3D/universal-din/) | [Project folder](universal-din/) |
+| DIN rail SmartShunt 300A holder | [Open configurator](https://oliveres.github.io/3D/smartshunt/) | [Project folder](smartshunt/) |
+| LilyGO T-PoE Pro DIN holder | [Open configurator](https://oliveres.github.io/3D/lilygo-tpoe-holder/) | [Project folder](lilygo-tpoe-holder/) |
+| LilyGO T-PoE Pro DIN enclosure | [Open configurator](https://oliveres.github.io/3D/lilygo-tpoe-enclosure/) | [Project folder](lilygo-tpoe-enclosure/) |
 | Parametric rebar cap — 6 / 8 / 10 / 12 mm | [Open configurator](https://oliveres.github.io/3D/rebar-cap/) | [Project folder](rebar-cap/) |
 | RISER cable breakout box — one oval inlet, two conduit outlets | [Open configurator](https://oliveres.github.io/3D/riser-splitter/) | [Project folder](riser-splitter/) |
 
@@ -24,6 +27,8 @@ The universal DIN adapter is an open four-hole frame with adjustable A/B pitches
 
 The RISER breakout box routes continuous fibres without splices. Its package includes left and right rack-mount bases, one common lid, the parametric OpenSCAD source and an online/offline browser configurator. Revision 17 extends the default dimensions to 46 × 32 × 122 mm, providing 67 mm between the RISER neck and divider. The rack ears remain 44.45 mm apart and are centred on the longer body. The inlet is 13.2 × 13.7 mm and the conduits are Ø15.8 / 10.5 mm. Custom dimensions are generated entirely in the browser.
 
+The SmartShunt 300A adapter provides a 100.8 mm M6 mounting pattern on a separate carrier. The LilyGO T-PoE Pro projects provide either an open PCB frame or a ventilated enclosure with a lid and one shared connector opening. Both LilyGO tools offer forward, up and down connector directions. All three tools support rail-fit adjustment, work offline, and include printable STL files and assembly instructions. They remain fit prototypes pending physical checks.
+
 ## One Pages site, multiple tools
 
 GitHub Pages publishes the root of the `main` branch. `.nojekyll` keeps the site as plain static files; no build system is needed.
@@ -35,6 +40,9 @@ index.html                  → https://oliveres.github.io/3D/
 din-rail/index.html         → https://oliveres.github.io/3D/din-rail/
 mega-fuse/index.html        → https://oliveres.github.io/3D/mega-fuse/
 universal-din/index.html    → https://oliveres.github.io/3D/universal-din/
+smartshunt/index.html → https://oliveres.github.io/3D/smartshunt/
+lilygo-tpoe-holder/index.html → https://oliveres.github.io/3D/lilygo-tpoe-holder/
+lilygo-tpoe-enclosure/index.html → https://oliveres.github.io/3D/lilygo-tpoe-enclosure/
 rebar-cap/index.html        → https://oliveres.github.io/3D/rebar-cap/
 riser-splitter/index.html   → https://oliveres.github.io/3D/riser-splitter/
 ```

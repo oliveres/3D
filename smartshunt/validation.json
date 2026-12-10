@@ -1,0 +1,21 @@
+{
+  "valid_closed_parts": true,
+  "no_assembly_or_hardware_collision": true,
+  "matching_contact_area_mm2": 562.204147035833,
+  "nominal_M6_pitch_mm": 100.8,
+  "M6_pitch_range_mm": [
+    99.8,
+    101.8
+  ],
+  "M6_head_travel_each_mm": 1,
+  "M6_head_recess_margin_mm": 1.26,
+  "M6_retaining_wall_mm": 2.5,
+  "carrier_print_size_mm": [
+    27,
+    120,
+    8.5
+  ],
+  "spring_static_clearance_mm": 0.8,
+  "clip_unchanged_from_MEGA_v5": true,
+  "physical_fit_tested": false
+}

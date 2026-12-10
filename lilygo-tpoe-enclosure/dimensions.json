@@ -1,0 +1,176 @@
+{
+  "revision": 1,
+  "units": "mm",
+  "parts": {
+    "body_forward": {
+      "volume_mm3": 59056.69575608157,
+      "print_dimensions_mm": [
+        118.89174276,
+        104.64978980000001,
+        28.600000000000016
+      ],
+      "assembly_bounds_mm": [
+        [
+          -3.6144520425096243e-17,
+          -52.324894900000004,
+          -4.2
+        ],
+        [
+          28.600000000000005,
+          52.324894900000004,
+          114.69174276
+        ]
+      ]
+    },
+    "body_up": {
+      "volume_mm3": 59056.69575608157,
+      "print_dimensions_mm": [
+        115.54978980000001,
+        101.69174276000001,
+        28.600000000000012
+      ],
+      "assembly_bounds_mm": [
+        [
+          -3.6144520425096243e-17,
+          -50.54587138,
+          -4.2
+        ],
+        [
+          28.600000000000005,
+          51.145871379999996,
+          111.34978980000001
+        ]
+      ]
+    },
+    "body_down": {
+      "volume_mm3": 59056.69575608157,
+      "print_dimensions_mm": [
+        115.54978980000001,
+        101.69174276000001,
+        28.600000000000016
+      ],
+      "assembly_bounds_mm": [
+        [
+          -3.6144520425096243e-17,
+          -51.145871379999996,
+          -4.2
+        ],
+        [
+          28.600000000000005,
+          50.54587138,
+          111.34978980000001
+        ]
+      ]
+    },
+    "lid": {
+      "volume_mm3": 22719.20139586102,
+      "print_dimensions_mm": [
+        101.69174276,
+        104.64978980000001,
+        4.400000000000009
+      ],
+      "assembly_bounds_mm": [
+        [
+          26.6,
+          -52.324894900000004,
+          13.0
+        ],
+        [
+          31.0,
+          52.324894900000004,
+          114.69174276
+        ]
+      ]
+    },
+    "panel": {
+      "volume_mm3": 1690.8294059199998,
+      "print_dimensions_mm": [
+        25.199999999999996,
+        89.64978980000001,
+        2.0
+      ],
+      "assembly_bounds_mm": [
+        [
+          3.2,
+          -44.824894900000004,
+          111.69174276
+        ],
+        [
+          28.4,
+          44.824894900000004,
+          113.69174276
+        ]
+      ]
+    }
+  },
+  "PCB_thickness_assumed_mm": 1.6,
+  "PCB_rear_plane_mm": 7.0,
+  "PCB_component_side_mm": 8.6,
+  "lid_inner_plane_mm": 28.6,
+  "wall_thickness_mm": 2.4,
+  "floor_thickness_mm": 3.0,
+  "lid_thickness_mm": 2.4,
+  "panel_thickness_mm": 2.0,
+  "panel_clearance_per_side_mm": 0.2,
+  "lid_fasteners": "4 x M3 x 8 countersunk screws + 4 plain M3 nuts",
+  "PCB_fasteners": "4 x M2.5 x 12 countersunk screws + 4 plain M2.5 nuts; verify stack",
+  "ports": [
+    {
+      "id": "terminal_4p_a",
+      "label": "4-pin terminal A",
+      "v": 14.9352,
+      "width": 16.8,
+      "x0": 8.0,
+      "x1": 21.6,
+      "status": "DXF pin centre; mating plug height provisional"
+    },
+    {
+      "id": "terminal_4p_b",
+      "label": "4-pin terminal B",
+      "v": 33.655,
+      "width": 16.8,
+      "x0": 8.0,
+      "x1": 21.6,
+      "status": "DXF pin centre; mating plug height provisional"
+    },
+    {
+      "id": "ethernet",
+      "label": "Ethernet",
+      "v": 60.2234,
+      "width": 17.2,
+      "x0": 8.0,
+      "x1": 23.0,
+      "status": "HanRun 16.54 x 14.00 suggested opening + print/access clearance"
+    },
+    {
+      "id": "terminal_2p",
+      "label": "2-pin terminal",
+      "v": 75.565,
+      "width": 8.9,
+      "x0": 8.0,
+      "x1": 21.6,
+      "status": "DXF pin centre; mating plug height provisional"
+    }
+  ],
+  "common_opening_mm": [
+    75.2,
+    18.8
+  ],
+  "common_opening_v_bounds_mm": [
+    5.8,
+    81.0
+  ],
+  "common_opening_x_bounds_mm": [
+    6.6,
+    25.4
+  ],
+  "USB": {
+    "u": 84.98254276,
+    "v": 45.8724,
+    "access": "common connector panel",
+    "status": "Same direction as Ethernet, confirmed by user"
+  },
+  "physical_fit_tested": false,
+  "rail_stop_spacing_mm": 35.75,
+  "U_spring_wall_mm": 1.4
+}

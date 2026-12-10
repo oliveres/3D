@@ -1,0 +1,55 @@
+{
+  "units": "mm",
+  "source": "https://github.com/Xinyuan-LilyGO/LilyGO-T-ETH-Series/blob/master/shell/T-POE-Pro.DXF",
+  "sha256": "ff08ec590f12a1b1a59e4815b803d02f82e86c3a170c9903028fb87f0056ec15",
+  "note": "Measured from centre-lines in official DXF; not physical measurements. KeepOutLayer circle strokes excluded. Outline is an approximate manufacturing reference, not a dimensioned toleranced drawing.",
+  "nominal_product_envelope_including_connectors": [
+    104,
+    86,
+    18
+  ],
+  "outline_extents_mm": [
+    95.09174276,
+    86.04978980000001
+  ],
+  "holes": [
+    {
+      "x": 80.49120046,
+      "y": 42.8244,
+      "diameter": 2.999999080000009,
+      "handle": "105",
+      "x_from_outline": 2.7105432200000052,
+      "y_from_outline": 2.463799999999999
+    },
+    {
+      "x": 170.35640046,
+      "y": 123.7488,
+      "diameter": 2.999999080000009,
+      "handle": "108",
+      "x_from_outline": 92.57574322,
+      "y_from_outline": 83.38820000000001
+    },
+    {
+      "x": 80.49705769999998,
+      "y": 123.7687898,
+      "diameter": 2.9999990799999807,
+      "handle": "10B",
+      "x_from_outline": 2.7164004599999885,
+      "y_from_outline": 83.4081898
+    },
+    {
+      "x": 170.43260046,
+      "y": 42.90059999999999,
+      "diameter": 2.999999080000009,
+      "handle": "10E",
+      "x_from_outline": 92.65194322,
+      "y_from_outline": 2.539999999999992
+    }
+  ],
+  "pitch": {
+    "top_dx": 89.85934276000002,
+    "bottom_dx": 89.9414,
+    "left_dy": 80.9443898,
+    "right_dy": 80.84820000000002
+  }
+}

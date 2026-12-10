@@ -1,0 +1,43 @@
+{
+  "revision": 1,
+  "clip_revision": 5,
+  "units": "mm",
+  "nominal_mounting_pitch": 100.8,
+  "pitch_range": [
+    99.8,
+    101.8
+  ],
+  "bolt_travel_each": 0.5,
+  "holder_width": 27,
+  "holder_length": 120,
+  "holder_depth": 18.7,
+  "shunt_seating_plane_from_rail_face": 14.5,
+  "shunt_nominal_envelope": [
+    43.7,
+    120,
+    44
+  ],
+  "assembly_nominal_envelope": [
+    49.2,
+    120,
+    62.7
+  ],
+  "mounting_foot_width": 16,
+  "mounting_foot_thickness": 9,
+  "shunt_mounting_holes": 6.5,
+  "mounting_bolts": "2 x M6 x 20 hex head, 10 mm AF; length to suit washers/nuts",
+  "M6_head_pocket_AF": 10.35,
+  "M6_head_pocket_depth": 5.5,
+  "M6_shaft_slot": [
+    6.6,
+    7.6
+  ],
+  "M6_retaining_wall": 2.5,
+  "M4_assembly": "2 x M4 x 8 DIN 912 and two plain M4 nuts",
+  "spring_static_gap": 0.8,
+  "rail_stop_spacing": 35.75,
+  "retaining_tip_gap": 31.8,
+  "source": "https://www.victronenergy.com/upload/documents/Dimension-Drawing-SmartShunt-300A.pdf",
+  "physical_validation": false,
+  "clip_sha256": "992dcbf49e4dd9f62c3e23fc441c469294b0090a11ce8afc402a6ddd7fcf5fa8"
+}
