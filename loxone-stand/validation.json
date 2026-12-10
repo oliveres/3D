@@ -1,0 +1,61 @@
+{
+  "revision": 5,
+  "insertion": "from underside only; closed side faces",
+  "nut": "M24 regular hex, DIN 934 or ISO 4032",
+  "nut_max_AF_mm": 36,
+  "nut_max_height_mm": 21.5,
+  "pocket_AF_mm": 36.3,
+  "pocket_axial_width_mm": 21.8,
+  "pocket_centres_yz_mm": [
+    53.5,
+    19
+  ],
+  "cable_chamber_width_mm": 28.8,
+  "main_14mm_cable_route_unchanged": true,
+  "physical_fit_tested": false,
+  "minimum_separations_mm": {
+    "cable_chamber": 2.6000000000000014,
+    "mounting_screw_pilot": 6.120725998472061,
+    "front_vent": 4.022203345508124,
+    "sloping_back_wall": 6.6699761208176715,
+    "outer_side_wall": 2.499999899999999
+  },
+  "bottom_insertion_sweep_clear": true,
+  "meshes": {
+    "Loxone_cable_cover_v5.stl": {
+      "bounds_mm": [
+        [
+          -14.525,
+          -22.825,
+          0.0
+        ],
+        [
+          14.525,
+          22.825,
+          3.0
+        ]
+      ],
+      "volume_mm3": 3923.1942615449766,
+      "faces": 268,
+      "closed_single_solid": true
+    },
+    "Loxone_stand_M24_v5.stl": {
+      "bounds_mm": [
+        [
+          -42.2,
+          0.0,
+          0.0
+        ],
+        [
+          42.2,
+          89.4,
+          79.4973
+        ]
+      ],
+      "volume_mm3": 231827.20518580228,
+      "faces": 2746,
+      "closed_single_solid": true
+    }
+  },
+  "outer_envelope_unchanged": true
+}

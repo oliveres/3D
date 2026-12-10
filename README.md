@@ -16,6 +16,7 @@
 | LilyGO T-PoE Pro DIN enclosure | [Open configurator](https://oliveres.github.io/3D/lilygo-tpoe-enclosure/) | [Project folder](lilygo-tpoe-enclosure/) |
 | Parametric rebar cap — 6 / 8 / 10 / 12 mm | [Open configurator](https://oliveres.github.io/3D/rebar-cap/) | [Project folder](rebar-cap/) |
 | RISER cable breakout box — one oval inlet, two conduit outlets | [Open configurator](https://oliveres.github.io/3D/riser-splitter/) | [Project folder](riser-splitter/) |
+| Loxone tabletop stand — two bottom-loading M24 ballast pockets | [Open 3D preview](https://oliveres.github.io/3D/loxone-stand/) | [Project folder](loxone-stand/) |
 
 The DIN rail project provides a common-potential connection point for cable lugs, for example in Victron Energy systems. The separate MEGA fuse project mounts a fuse vertically across the rail on a compact 27 mm carrier. Both packages include printable STL files, STEP models, an OpenSCAD source, a Bambu Studio project and printing instructions.
 
@@ -28,6 +29,8 @@ The universal DIN adapter is an open four-hole frame with adjustable A/B pitches
 The RISER breakout box routes continuous fibres without splices. Its package includes left and right rack-mount bases, one common lid, the parametric OpenSCAD source and an online/offline browser configurator. Revision 17 extends the default dimensions to 46 × 32 × 122 mm, providing 67 mm between the RISER neck and divider. The rack ears remain 44.45 mm apart and are centred on the longer body. The inlet is 13.2 × 13.7 mm and the conduits are Ø15.8 / 10.5 mm. Custom dimensions are generated entirely in the browser.
 
 The SmartShunt 300A adapter provides a 100.8 mm M6 mounting pattern on a separate carrier. The LilyGO T-PoE Pro projects provide either an open PCB frame or a ventilated enclosure with a lid and one shared connector opening. Both LilyGO tools offer forward, up and down connector directions. All three tools support rail-fit adjustment, work offline, and include printable STL files and assembly instructions. They remain fit prototypes pending physical checks.
+
+The Loxone tabletop stand includes two bottom-loading pockets for real M24 ballast nuts, closed outer side walls and a separate 28.8 mm cable chamber. Its v5 package includes the stand and matching cover STL files, editable OpenSCAD source and an offline 3D preview with a cross-section and optional nut references. See the project guide for mounting compatibility, printing and adhesive-fit notes.
 
 ## One Pages site, multiple tools
 
@@ -45,6 +48,7 @@ lilygo-tpoe-holder/index.html → https://oliveres.github.io/3D/lilygo-tpoe-hold
 lilygo-tpoe-enclosure/index.html → https://oliveres.github.io/3D/lilygo-tpoe-enclosure/
 rebar-cap/index.html        → https://oliveres.github.io/3D/rebar-cap/
 riser-splitter/index.html   → https://oliveres.github.io/3D/riser-splitter/
+loxone-stand/index.html     → https://oliveres.github.io/3D/loxone-stand/
 ```
 
 To add another tool:
