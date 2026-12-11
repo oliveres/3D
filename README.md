@@ -30,7 +30,7 @@ The RISER breakout box routes continuous fibres without splices. Its package inc
 
 The SmartShunt 300A adapter provides a 100.8 mm M6 mounting pattern on a separate carrier. The LilyGO T-PoE Pro projects provide either an open PCB frame or a ventilated enclosure with a lid and one shared connector opening. Both LilyGO tools offer forward, up and down connector directions. All three tools support rail-fit adjustment, work offline, and include printable STL files and assembly instructions. They remain fit prototypes pending physical checks.
 
-The Loxone tabletop stand includes two bottom-loading pockets for real M24 ballast nuts, closed outer side walls and a separate 28.8 mm cable chamber. Its v5 package includes the stand and matching cover STL files, editable OpenSCAD source and an offline 3D preview with a cross-section and optional nut references. See the project guide for mounting compatibility, printing and adhesive-fit notes.
+The Loxone tabletop stand includes two bottom-loading pockets for real M24 ballast nuts, closed outer side walls and a separate 28.8 mm cable chamber. Its v7 package adds a 15 mm L-shaped cable retainer with a 2.5 mm side gap and 45° lower front/rear chamfers. It includes the updated stand, unchanged compatible v5 cover, editable OpenSCAD source and an offline 3D preview with cross-section, cable outlet detail and optional nut references. See the project guide for mounting compatibility, printing and adhesive-fit notes.
 
 ## One Pages site, multiple tools
 

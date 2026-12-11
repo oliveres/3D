@@ -1,5 +1,5 @@
 // =====================================================================
-//  Loxone tabletop stand v5: two bottom-loading M24 ballast pockets.
+//  Loxone tabletop stand v7: two bottom-loading M24 ballast pockets.
 //  Recovered v3 mounting face retained; check fit to the actual device.
 //
 //  Originální montážní rámeček Loxone (000455 bílý / 000456 antracit)
@@ -48,7 +48,8 @@ width      = 84.4; // ŠÍŘKA čelní plochy
 front_lip  = 6.3;  // svislá čelní hrana dole (dopočet na výšku 80,6)
 depth      = 89.4; // celková hloubka podstavy
 back_h     = 12;   // výška zadní hrany
-edge_r     = 1.2;  // zaoblení bočního profilu
+edge_r     = 1.2;  // radius of the remaining side-profile corners
+bottom_chamfer = 1.2; // front and rear base edges: 45 degrees, 1.2 mm legs
 
 
 /* [ Větrací otvor a kabel ] */
@@ -60,6 +61,17 @@ vent_side  = 42;   // délka spodní strany trojúhelníku
 vent_depth = 18;   // hloubka větracího prostoru za čelní plochou
 cable_hole = true; // kanálek z větracího prostoru do komory a ven vzadu
 cable_d    = 14;
+
+/* [ Rear cable retainer ] */
+// Viewed FROM BEHIND: support starts on the left (+X); gap stays on the right (-X).
+// Nominal outlet: 14 mm wide, 6 mm high. Integral L support, printed on the bed.
+cable_support_t = 1.5;
+cable_support_gap = 2.5;
+cable_lip_h = 1.5; // additional height above the support: 3 mm total
+cable_lip_w = 1.5;
+cable_support_cover_gap = 0.2; // stop just before the cover recess
+// Keep the full support thickness inside the chamfered bottom rear edge.
+cable_support_setback = bottom_chamfer;
 
 
 /* [ Cable chamber and feet ] */
@@ -106,6 +118,10 @@ top_z   = front_lip + face_dz;
 u_c     = face_len / 2;               // střed čelní plochy po sklonu
 ledge_w = pocket_w + 0.6; // cover rests mainly on the original 3 mm front/rear ledges
 
+// Extend the support along the full rear passage, leaving clearance to the lid recess.
+cable_support_depth = depth - cable_support_setback
+    - (pocket_y + pocket_d/2 + cover_t + cable_support_cover_gap);
+
 echo(str(">> vyska ", top_z, "   pudorys ", width, " x ", depth));
 echo(str(">> celni plocha ", width, " x ", face_len, " pri ", tilt, " st."));
 
@@ -137,8 +153,15 @@ module body() {
     translate([-width/2, 0, 0])
         rotate([90, 0, 90])
             linear_extrude(height = width)
-                offset(r = edge_r) offset(delta = -edge_r)
-                    polygon(side_profile);
+                intersection() {
+                    offset(r = edge_r) offset(delta = -edge_r)
+                        polygon(side_profile);
+                    // Trim only the two lower rounds to straight 45-degree faces.
+                    // Equal chamfer/radius preserves the original tangent endpoints.
+                    polygon([[0,bottom_chamfer],[0,front_lip],
+                        [face_dy,top_z],[depth,back_h],[depth,bottom_chamfer],
+                        [depth-bottom_chamfer,0],[bottom_chamfer,0]]);
+                }
 }
 
 
@@ -202,6 +225,23 @@ module cable_route() {
     }
 }
 
+
+// Integral L-shaped support located at the rear cable outlet.
+// A 1 mm overlap into the left wall makes the support part of the same solid.
+module cable_retainer() {
+    if (cable_hole) {
+        tip_x = -cable_d/2 + cable_support_gap;
+        y = depth - cable_support_setback - cable_support_depth;
+        assert(cable_support_gap > 0 && cable_support_gap + cable_lip_w < cable_d);
+        assert(cable_support_t > 0 && cable_support_t + cable_lip_h < 6);
+        assert(y > pocket_y + pocket_d/2 + cover_t,
+            "Cable retainer must stay clear of the chamber cover");
+        translate([tip_x,y,0])
+            cube([cable_d-cable_support_gap+1,cable_support_depth,cable_support_t]);
+        translate([tip_x,y,cable_support_t])
+            cube([cable_lip_w,cable_support_depth,cable_lip_h]);
+    }
+}
 
 // ---------------------------------------------------------------------
 //  Central cable chamber with a tapered roof
@@ -275,7 +315,7 @@ module feet() {
 // ---------------------------------------------------------------------
 //  Sestavení
 // ---------------------------------------------------------------------
-module stand() {
+module stand_without_retainer() {
     difference() {
         body();
         screw_holes();
@@ -285,6 +325,21 @@ module stand() {
         weight_pocket();
         nut_pockets();
         feet();
+    }
+}
+
+module stand() {
+    union() {
+        stand_without_retainer();
+        cable_retainer();
+    }
+}
+
+module cable_detail() {
+    intersection() {
+        stand();
+        translate([-10,pocket_y+pocket_d/2+cover_t-1,-0.1])
+            cube([20,depth-(pocket_y+pocket_d/2+cover_t-1)+0.2,9.1]);
     }
 }
 
@@ -299,7 +354,8 @@ module cover() {
 }
 
 
-if (part == "nuts") reference_nuts();
+if (part == "cable_detail") cable_detail();
+else if (part == "nuts") reference_nuts();
 else if (part == "section") intersection() { stand(); back_half(); }
 else if (part == "section_nuts") intersection() { reference_nuts(); back_half(); }
 else if (part == "pocket_voids") intersection() { nut_pockets(); body(); }

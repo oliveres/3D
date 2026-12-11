@@ -1,5 +1,5 @@
 {
-  "revision": 5,
+  "revision": 7,
   "insertion": "from underside only; closed side faces",
   "nut": "M24 regular hex, DIN 934 or ISO 4032",
   "nut_max_AF_mm": 36,
@@ -39,7 +39,7 @@
       "faces": 268,
       "closed_single_solid": true
     },
-    "Loxone_stand_M24_v5.stl": {
+    "Loxone_stand_M24_v7.stl": {
       "bounds_mm": [
         [
           -42.2,
@@ -52,10 +52,33 @@
           79.4973
         ]
       ],
-      "volume_mm3": 231827.20518580228,
-      "faces": 2746,
+      "volume_mm3": 232056.36780095557,
+      "faces": 2588,
       "closed_single_solid": true
     }
   },
-  "outer_envelope_unchanged": true
+  "outer_envelope_unchanged": true,
+  "cable_retainer": {
+    "base_height_mm": 1.5,
+    "additional_lip_height_mm": 1.5,
+    "total_lip_height_mm": 3,
+    "lip_width_mm": 1.5,
+    "right_gap_from_rear_mm": 2.5,
+    "depth_mm": 15,
+    "setback_mm": 1.2,
+    "outlet_height_mm": 6,
+    "clear_height_above_base_mm": 4.5,
+    "clear_height_above_lip_mm": 3,
+    "integral_connected_support": true,
+    "cover_recess_clearance_mm": 0.2,
+    "actual_cover_clearance_mm": 0.375,
+    "full_length_lip": true
+  },
+  "lower_front_and_rear_edges": {
+    "profile": "45-degree chamfer",
+    "legs_mm": 1.2,
+    "face_normals_and_areas_verified": true,
+    "other_rounds_unchanged": true
+  },
+  "cover_unchanged": "Loxone_cable_cover_v5.stl"
 }
